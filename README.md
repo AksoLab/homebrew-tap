@@ -3,7 +3,7 @@
 [Dis](https://disein.app/) — design tool for you and your coding agents (macOS).
 
 ```sh
-brew install --cask <owner>/tap/dis
+brew install --cask aksolab/tap/dis
 ```
 
 Dis updates itself (`auto_updates true`), so `brew upgrade` skips it unless you pass `--greedy`.
